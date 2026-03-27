@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Café Élysée</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <h1>Café Élysée</h1>
+  <p>Experiencia minimalista europea</p>
+</header>
+
+<!-- FILTROS -->
+<div class="categories">
+  <button class="active" onclick="filterCategory(event,'all')">Todo</button>
+  <button onclick="filterCategory(event,'cafe')">Café</button>
+  <button onclick="filterCategory(event,'desayuno')">Desayuno</button>
+  <button onclick="filterCategory(event,'postre')">Postres</button>
+</div>
+
+<!-- MENÚ -->
+<div class="menu" id="menu"></div>
+
+<!-- BOTÓN FLOTANTE -->
+<div class="cart-button" onclick="openCart()">
+  🛒 <span id="count">0</span>
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<!-- PANEL -->
+<div class="cart-panel" id="cartPanel">
+
+  <div class="close-btn" onclick="closeCart()">✕</div>
+
+  <h3>Tu pedido</h3>
+
+  <div id="cartItems"></div>
+  <div id="total">$0</div>
+
+  <button onclick="sendWhatsApp()">Enviar pedido</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
